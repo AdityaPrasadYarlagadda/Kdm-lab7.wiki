@@ -34,16 +34,16 @@ In the Entities we have a class called Thing which is superclass of everything. 
 **Edges**: 14
 
 **Predicates:**
-Relation between instances.
+It defines Relation between instances.
 
-For eg: Mary is the daughter of the person. So "daughter of" is Predicate.
+For eg: Siva is the Father of the person. So "father of" is Predicate.
 
-**Triples:**
+**Triples:** It establishes connection between resources and has the form:
 Subject, Predicate, Object
 
-For eg: Mary is the daughter of the person.
+For eg: Siva is the father of the person.
 
-Triple is Mary 'daughter of' person
+Triple is Siva 'father of' person
 
 I had printed the Female person's name using the SPARQL Query and got below output.
 
